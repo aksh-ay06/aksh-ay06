@@ -1,24 +1,14 @@
-Hi,I am Akshay Patel, a research data analyst with @DataDrivenWV helping provide data driven, technical insights, and solutions.
+# Akshay Patel
 
-About me:
-  - Master in Industrial Engieering @WVU
-  - Bachelors in Chemical Engineering @NIT Bhopal
+Machine learning engineer. I build ML systems end to end, from data pipelines and training to evaluation and serving. MS in Industrial Engineering, West Virginia University. **Open to MLE roles.**
 
-Tech Stack:
-  - Programming Languges: Python,C++,Javascript,SQL
-  - Databases: PostgreSQL,MongoDB
-  - Machine Learning : Sckit-Learn,Pytorch,MLflow,OpenSearch
-  - Devops: Airflow,Docker,AWS
+[Portfolio](https://akshayxcode.com) · [LinkedIn](https://www.linkedin.com/in/aksh-ay06)
 
-Work Experience:
-  - Graduate Research Assistant @Pollution Prevention Group at WVU IMSE (January 2024-December 2025) - helped SME become more energy efficient and save money by helping them file for federal funding.
-  - Cybersecurity Analyst @DataDrivenWV (Fall 2025) - helped build a on-prem decision support system that streamlined the security audit process for SCA and ISSO's by 30% using cosine similiarity.
+### Selected work
 
-Hobbies:
-  - Bowling,Pool,Working Out,( open to any new hobbyhopping and see if anything resonates with me.)
-  - Reading ( could be anything currently reading about wine.)
-  - Cooking
+- **[Two-stage recommender](https://github.com/aksh-ay06/two-stage-recommender)**: two-tower + EASE retrieval with LightGBM LambdaRank reranking, on MovieLens-1M and H&M (31.8M purchases). +6.7% NDCG@10 over tuned EASE on a strict time split; 8 ms p50 serving.
+- **[arXiv RAG](https://github.com/aksh-ay06/RAG)**: hybrid BM25 + k-NN search over a daily-ingested paper corpus, local LLM, zero-downtime reindexing. FastAPI, OpenSearch, Airflow, 200+ tests.
+- **[Demand forecasting](https://github.com/aksh-ay06/forecasting)**: LightGBM on 74M transactions with strict temporal features, hierarchical backoff for unseen items, and quantile intervals.
+- **[ML monitoring](https://github.com/aksh-ay06/pmmds)**: PSI drift detection, champion/challenger retraining, MLflow registry, Prometheus.
 
-Currently Reading:
-  - Building Large Language Model from Scratch
-  - Desiging Data Intensive Application
+**Stack:** Python, SQL, PyTorch, scikit-learn, LightGBM, MLflow, FastAPI, Airflow, Docker, AWS/GCP
