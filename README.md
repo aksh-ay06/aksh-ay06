@@ -1,6 +1,6 @@
 # Akshay Patel
 
-I build machine learning systems, mostly recommenders and retrieval. I have an M.S. in Industrial Engineering from West Virginia University, and I'm looking for ML engineer roles.
+I build machine learning systems, mostly recommenders and retrieval. I have an M.S. in Industrial Engineering from West Virginia University, and I'm looking for DS/ML engineer roles.
 
 [Portfolio](https://akshayxcode.com) · [LinkedIn](https://www.linkedin.com/in/aksh-ay06)
 
