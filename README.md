@@ -10,7 +10,7 @@
 
 ## About
 
-I build machine learning and LLM systems — recommenders, retrieval, and agents — and I spend much of my time on evaluation: held-out sets, baselines, and what each result actually costs. I'm a research data analyst at Data Driven WV with an M.S. in Industrial Engineering from West Virginia University, based in Boston.
+I build machine learning and LLM systems , recommenders, retrieval, and agents, and I spend much of my time on evaluation: held-out sets, baselines, and what each result actually costs. I'm a research data analyst at Data Driven WV with an M.S. in Industrial Engineering from West Virginia University, based in Boston.
 
 **Open to:** ML Engineering · AI Engineering · Data Science roles.
 
