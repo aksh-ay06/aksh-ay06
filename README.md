@@ -33,7 +33,7 @@ Four of these form one system for health-insurance claims: a coverage assistant,
 
 **Researcher / Data Analyst, Grant Fund Implementation** · Data Driven WV, West Virginia University · `Jul 2026 – present`
 - Data science for two West Virginia grant programs, opioid-settlement funding and broadband expansion: clustering and classification to find funding priorities and target populations.
-- Tableau dashboards and ArcGIS maps of funding allocation, program impact and broadband coverage gaps.
+- PowerBI dashboards and ArcGIS maps of funding allocation, program impact and broadband coverage gaps.
 
 **Cybersecurity Analyst (NLP)** · Data Driven WV, West Virginia University · `Aug 2025 – Dec 2025`
 - Led a team of 4 building an NLP system that maps security evidence to NIST 800-53 controls, cutting manual audit work by **30%**.
