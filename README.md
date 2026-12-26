@@ -31,7 +31,7 @@ Four of these form one system for health-insurance claims: a coverage assistant,
 
 ## Experience
 
-**Researcher / Data Analyst, Grant Fund Implementation** · Data Driven WV, West Virginia University · `Jul 2026 – present`
+**Researcher / Data Analyst, Grant Fund Implementation** · Data Driven WV, West Virginia University · `Jul 2026 – Dec 2026`
 - Data science for two West Virginia grant programs, opioid-settlement funding and broadband expansion: clustering and classification to find funding priorities and target populations.
 - PowerBI dashboards and ArcGIS maps of funding allocation, program impact and broadband coverage gaps.
 
