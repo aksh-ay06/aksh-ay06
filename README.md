@@ -36,7 +36,7 @@ Four of these form one system for health-insurance claims: a coverage assistant,
 - PowerBI dashboards and ArcGIS maps of funding allocation, program impact and broadband coverage gaps.
 
 **Cybersecurity Analyst (NLP)** · Data Driven WV, West Virginia University · `Aug 2025 – Dec 2025`
-- Led a team of 4 building an NLP system that maps security evidence to NIST 800-53 controls, cutting manual audit work by **30%**.
+- Led a team of 4 building an NLP system that maps security evidence to NIST 800-53 controls. A proof of concept, estimated to cut manual audit work by **30%**.
 - MiniLM embeddings with rule-based checks in PostgreSQL, served on-prem through FastAPI with a React dashboard.
 
 **Graduate Research Assistant** · Industrial & Management Systems Engineering, West Virginia University · `Jan 2024 – Dec 2025`
