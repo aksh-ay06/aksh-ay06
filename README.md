@@ -27,7 +27,7 @@ Four of these form one system for health-insurance claims: a coverage assistant,
 | [**Two-stage recommender**](https://github.com/aksh-ay06/two-stage-recommender) · [write-up](https://akshayxcode.com/projects/two-stage-recommender) | Two-tower and EASE retrieval with a LightGBM LambdaRank reranker on MovieLens-1M and H&M (31.8M purchases). **+21.8% MAP@12** over the best H&M baseline; the served model runs at **9 ms p50** | PyTorch · LightGBM · FastAPI |
 | [**arXiv RAG**](https://github.com/aksh-ay06/RAG) · [write-up](https://akshayxcode.com/projects/arxiv-rag) | Question answering over arXiv CS papers ingested every weekday, with hybrid BM25 + k-NN search, reranking and a local LLM. Finds **69.7%** of the right papers in the top 3 vs. **62.4%** for BM25 alone; **334 tests** | FastAPI · OpenSearch · Airflow · Ollama |
 | [**ML monitoring**](https://github.com/aksh-ay06/Production-ML-Monitoring-Drift-Detection-System) | A taxi-fare model with PSI drift detection and champion/challenger retraining | MLflow · Prometheus · FastAPI |
-| [**Pollution and cancer**](https://github.com/aksh-ay06/BRFSS) · [write-up](https://akshayxcode.com/projects/brfss-pollution-cancer) | Survey-weighted regression and XGBoost on **433K** BRFSS respondents. State pollution was associated with cancer but added **no predictive gain** (ROC-AUC 0.799 with and without it) | statsmodels · XGBoost · SHAP |
+| [**Pollution and cancer**](https://github.com/aksh-ay06/BRFSS) · [write-up](https://akshayxcode.com/projects/brfss-pollution-cancer) | Survey-weighted regression and XGBoost on **433K** BRFSS respondents. State pollution was associated with cancer but added **no predictive gain** (ROC-AUC 0.799 with and without it) | samplics · XGBoost · SHAP |
 
 ## Experience
 
